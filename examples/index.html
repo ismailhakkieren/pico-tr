@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pico.CSS TR — Demo</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+  <main class="container">
+    <hgroup>
+      <h1>Pico.CSS Türkçe</h1>
+      <p>Minimal classless CSS framework — Türkçe demo</p>
+    </hgroup>
+
+    <h3>Türkçe Form</h3>
+    <form>
+      <label for="ad">Ad Soyad
+        <input id="ad" type="text" placeholder="Adınız Soyadınız" required>
+      </label>
+
+      <label for="email">E-posta
+        <input id="email" type="email" placeholder="ornek@site.com" required>
+        <small>Geçerli bir e-posta giriniz.</small>
+      </label>
+
+      <label for="sehir">Şehir
+        <select id="sehir">
+          <option>İstanbul</option>
+          <option>Ankara</option>
+          <option>İzmir</option>
+          <option>Şanlıurfa</option>
+          <option>Çanakkale</option>
+          <option>Iğdır</option>
+        </select>
+      </label>
+
+      <label>
+        <input type="checkbox" required>
+        Kullanım koşullarını kabul ediyorum
+      </label>
+
+      <button type="submit">Gönder</button>
+    </form>
+
+    <h3>Tablo (Türkçe Karakterli)</h3>
+    <table>
+      <thead><tr><th>Ad</th><th>Şehir</th><th>Doğum</th></tr></thead>
+      <tbody>
+        <tr><td>Ayşe Yılmaz</td><td>İstanbul</td><td>1990</td></tr>
+        <tr><td>Mehmet Şahin</td><td>Şanlıurfa</td><td>1985</td></tr>
+        <tr><td>Çiğdem Çelik</td><td>Iğdır</td><td>1992</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Dialog</h3>
+    <button onclick="document.getElementById('dlg').showModal()">Dialog Aç</button>
+
+    <dialog id="dlg">
+      <article>
+        <header>
+          <a href="#close" aria-label="" rel="prev" onclick="event.preventDefault();this.closest('dialog').close();"></a>
+          <h3>Onay</h3>
+        </header>
+        <p>Bu işlemi onaylıyor musunuz?</p>
+        <footer>
+          <button class="secondary" onclick="this.closest('dialog').close();">İptal</button>
+          <button onclick="this.closest('dialog').close();">Onayla</button>
+        </footer>
+      </article>
+    </dialog>
+  </main>
+
+  <script src="../src/pico-tr.js"></script>
+  <script>PicoTR.autoInit();</script>
+</body>
+</html>

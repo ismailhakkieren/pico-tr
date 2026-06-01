@@ -1,0 +1,14 @@
+{
+  "name": "pico-tr",
+  "version": "1.0.0",
+  "description": "Pico.CSS için Türkçe form yardımcısı + hazır UI örnekleri.",
+  "main": "src/pico-tr.js",
+  "files": ["src", "examples", "README.md", "LICENSE"],
+  "scripts": { "test": "echo \"No tests yet\" && exit 0" },
+  "keywords": ["pico", "picocss", "turkish", "türkçe", "tr", "i18n", "form", "a11y"],
+  "author": "İsmail Hakkı Eren",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ismailhakkieren/pico-tr.git" },
+  "homepage": "https://github.com/ismailhakkieren/pico-tr",
+  "peerDependencies": { "@picocss/pico": ">=2.0.0" }
+}
